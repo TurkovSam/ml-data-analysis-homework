@@ -56,9 +56,3 @@
 ```bash
 pip install kagglehub pandas numpy matplotlib seaborn scikit-learn shap
 ```
-
----
-
-## 6. Как запустить проект
-1. Склонируйте репозиторий.
-2. Откройте файл ноутбука `.ipynb` в среде **Google Colab** или локальном **Jupyter Notebook**.
